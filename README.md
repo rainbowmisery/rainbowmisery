@@ -1,1 +1,1 @@
-<img width="798" height="80" alt="1000006522" src="https://github.com/user-attachments/assets/82ecc6a2-7f6c-4243-b2a1-015a2a0c50aa" />[strawpge](https://rainbowmisery.straw.page) ⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[ata](https://lunaticeyes.atabook.org)
+<img width="300" height="554" alt="1000008322" src="https://github.com/user-attachments/assets/feffc838-d7b9-4756-b83b-3ada9c3e2364" />[strawpge](https://rainbowmisery.straw.page) ⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[ata](https://lunaticeyes.atabook.org)
